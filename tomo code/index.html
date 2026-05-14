@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tomodachi Life: Living the Dream — Fan Portal</title>
+  <meta name="description" content="Your island. Your Miis. Your chaos. Community hub for Tomodachi Life: Living the Dream." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="clouds" aria-hidden="true">
+    <span class="cloud cloud--1"></span>
+    <span class="cloud cloud--2"></span>
+    <span class="cloud cloud--3"></span>
+    <span class="cloud cloud--4"></span>
+  </div>
+
+  <main>
+    <section class="hero" aria-label="Download">
+      <div class="hero__bg" style="background-image: url('images/hero_main.jpg');"></div>
+      <div class="hero__content">
+        <img class="hero__logo" src="images/logo.png" width="360" height="auto" alt="Tomodachi Life: Living the Dream" />
+        <p class="hero__pill">Your island. Your Miis. Your chaos.</p>
+        <div class="hero__tags">
+          <span class="tag tag--pink">THE MOBILE PORT</span>
+          <span class="tag tag--mint">Free to Download</span>
+        </div>
+        <div class="os-grid" role="group" aria-label="Choose your platform">
+          <button type="button" class="os-btn" onclick="startSecureDownload()" aria-label="Download for iOS">
+            <span class="os-btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.975 1.87-.12.26-.252.93-.23 1.22.615 0 2.005-.2 2.896-.74 1.26-.79 2.27-2.615 2.27-4.49 0-1.04-.18-1.99-.53-2.93-.79.31-1.52.83-2.26 1.89zm-4.79 2.74c-.94.03-2.006.54-2.69 1.14-.78.68-1.4 1.84-1.4 2.93 0 1.09.42 2.09 1.12 2.69.51.48 1.86 1.13 2.73 1.13.15-.92.43-1.87 1.05-2.71.6-.81 1.47-1.43 2.4-1.79.46-.18 1.01-.31 1.57-.34-.18-.73-.48-1.4-.87-1.96-.45-.65-1.05-1.2-1.77-1.6-.65-.36-1.41-.59-2.24-.59z"/></svg>
+            </span>
+            <span class="os-btn__label">iOS</span>
+          </button>
+          <button type="button" class="os-btn" onclick="startSecureDownload()" aria-label="Download for Android">
+            <span class="os-btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85l1.84 3.18A11.25 11.25 0 0 0 2.03 16h19.94a11.25 11.25 0 0 0-3.37-6.52zM7 15c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm10 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg>
+            </span>
+            <span class="os-btn__label">Android</span>
+          </button>
+          <button type="button" class="os-btn" onclick="startSecureDownload()" aria-label="Download for Windows">
+            <span class="os-btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M3 5.548l7.14-.984v6.876H3V5.548zm7.14 6.012l-.002 6.888L3 17.452v-5.892h7.14zm.86-7.64L21 3v8.476h-10V3.92zm10 9.236H11v8.584l10 1.428V12.92z"/></svg>
+            </span>
+            <span class="os-btn__label">Windows</span>
+          </button>
+          <button type="button" class="os-btn" onclick="startSecureDownload()" aria-label="Download for macOS">
+            <span class="os-btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            </span>
+            <span class="os-btn__label">macOS</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" aria-labelledby="features-heading">
+      <div class="section__inner">
+        <div class="section__kicker-wrap">
+          <span class="tag tag--pink">WHAT AWAITS YOU</span>
+        </div>
+        <h2 id="features-heading" class="section__title">LIFE ON THE ISLAND</h2>
+        <p class="section__lede">Build routines, spark drama, and celebrate tiny victories—Tomodachi style.</p>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🏝️</div>
+            <h3 class="feature-card__title">Build Your Island</h3>
+            <p class="feature-card__text">Shape apartments, shops, and hangouts where your Miis live their funniest lives.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🧑‍🤝‍🧑</div>
+            <h3 class="feature-card__title">Create Your Miis</h3>
+            <p class="feature-card__text">Dial in voices, outfits, and personalities so every resident feels one-of-a-kind.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">💬</div>
+            <h3 class="feature-card__title">Friendships &amp; Rivalries</h3>
+            <p class="feature-card__text">Watch bonds grow, love triangles form, and rap battles settle the score.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🎉</div>
+            <h3 class="feature-card__title">Events &amp; Surprises</h3>
+            <p class="feature-card__text">Concerts, news flashes, and island moments that pop up when you least expect them.</p>
+          </article>
+        </div>
+
+        <div class="safety" id="safety">
+          <div class="section__kicker-wrap">
+            <span class="tag tag--pink">SECURITY VERIFIED</span>
+          </div>
+          <h2 class="section__title">YOUR SAFETY IS OUR PRIORITY</h2>
+          <p class="section__lede">Independent scan summary for the community build (replace image with your export).</p>
+          <div class="safety__frame">
+            <div class="safety__badge">
+              <span class="safety__score">0</span>
+              <span class="safety__slash">/</span>
+              <span class="safety__total">91</span>
+              <span class="safety__label">Engines Flagged</span>
+            </div>
+            <img class="safety__img" src="images/virus_total.png" width="920" height="340" alt="VirusTotal style scan summary: zero detections" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--lavender" aria-labelledby="carousel-heading">
+      <div class="section__inner">
+        <div class="section__kicker-wrap">
+          <span class="tag tag--pink">GAMEPLAY</span>
+        </div>
+        <h2 id="carousel-heading" class="section__title">SEE IT IN ACTION</h2>
+        <p class="section__lede">Swipe through a few island moments—perfectly pastel, perfectly Tomodachi.</p>
+
+        <div class="carousel" data-carousel>
+          <button type="button" class="carousel__nav carousel__nav--prev" data-carousel-prev aria-label="Previous screenshot">
+            ‹
+          </button>
+          <div class="carousel__viewport">
+            <div class="carousel__track">
+              <figure class="carousel__slide">
+                <img src="images/gameplay_1.jpg" width="960" height="540" alt="Tomodachi Life gameplay screenshot 1" />
+              </figure>
+              <figure class="carousel__slide">
+                <img src="images/gameplay_2.jpg" width="960" height="540" alt="Tomodachi Life gameplay screenshot 2" />
+              </figure>
+              <figure class="carousel__slide">
+                <img src="images/gameplay_1.jpg" width="960" height="540" alt="Tomodachi Life gameplay screenshot 3" />
+              </figure>
+            </div>
+          </div>
+          <button type="button" class="carousel__nav carousel__nav--next" data-carousel-next aria-label="Next screenshot">
+            ›
+          </button>
+          <div class="carousel__dots" data-carousel-dots></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="cta-band__inner">
+        <h2 id="cta-heading" class="cta-band__title">READY TO START LIVING?</h2>
+        <p class="cta-band__sub">Grab the build for your device and jump into island life.</p>
+        <button type="button" class="cta-band__btn" onclick="startSecureDownload()">Begin Download or Install Now</button>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Fan-made layout for tomodachi.guide — not affiliated with Nintendo. Replace <code>startSecureDownload()</code> when your flow is ready.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
